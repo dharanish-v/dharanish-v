@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Dharanish V. I build software that does its work on your device, not on a server.">
+  <img src="assets/hero-light.svg" width="100%" alt="Dharanish V. I build software that does its work on your device.">
 </picture>
 
-Your photos, health records and music library shouldn't need someone else's computer. These three projects are built around that.
+These three projects do their main work where you run them. Servers come in only where they're needed: hifigram reads your music from Telegram, and Moonflow can sync your devices if you choose to sign in.
 
 ## [omni-compress](https://github.com/dharanish-v/omni-compress)
 
