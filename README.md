@@ -1,39 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Dharanish V. I build software that does its work on your device.">
-</picture>
+<a href="https://dharanish-v.github.io/"><img src="assets/door.svg" width="100%" alt="Bring one word. A story you play in about three minutes. A small light crosses the hills at night, goes into a house, and the window lights up."></a>
 
-These three projects do their main work where you run them. Servers come in only where they're needed: hifigram reads your music from Telegram, and Moonflow can sync your devices if you choose to sign in.
+### It's night. Someone left a light on for you.
 
-## [omni-compress](https://github.com/dharanish-v/omni-compress)
+Think of one word you'd never post online. Give it to a small light, and carry it home through the dark.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/compress-dark.svg">
-  <img src="assets/compress-light.svg" width="100%" alt="Wide blocks squeezed into a small, dense strip">
-</picture>
+Your word never leaves your device. By the end, you'll know why that matters to me.
 
-Compresses images and audio, and makes ZIP files, with one API for the browser and Node.js. It picks the fastest engine available: native web APIs, FFmpeg WebAssembly or the FFmpeg on your machine. In the browser it runs in Web Workers, so the page stays responsive.
+**[Come in →](https://dharanish-v.github.io/)** &nbsp;Sound helps.
 
-**[Try the playground](https://dharanish-v.github.io/omni-compress/)** · [npm](https://www.npmjs.com/package/omni-compress) · `npm install omni-compress` · TypeScript
+<br>
 
-## [moonflow](https://github.com/dharanish-v/moonflow)
+<a href="https://dharanish-v.github.io/#narrow"><img src="assets/narrow.svg" width="32%" alt="The Narrow: a small light squeezes through a gap in red rock"></a> <a href="https://dharanish-v.github.io/#crowd"><img src="assets/crowd.svg" width="32%" alt="The Crowd: five identical faces above a skyline made of sound"></a> <a href="https://dharanish-v.github.io/#tide"><img src="assets/tide.svg" width="32%" alt="The Tide: a light hides in a paper boat while a searchlight passes"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cycle-dark.svg">
-  <img src="assets/cycle-light.svg" width="100%" alt="Moon phases across a 28-day cycle, with logged days and a predicted range">
-</picture>
+**The Narrow** is where you learn to be small. **The Crowd** is full of others who say they're you. In **The Tide**, something is looking for you. Each place is something I built, seen from the inside.
 
-A private period tracker for iPhone that installs from the browser. It works fully offline and sends nothing unless you choose to sign in to sync your devices. Predictions are always shown as a range, backups are encrypted by default, and a second PIN opens an empty decoy.
+<br>
 
-**[Open the app](https://dharanish-v.github.io/moonflow/)** · React 19, TypeScript, Dexie
+<details>
+<summary><b>In a hurry? Here are the three things, from the outside.</b></summary>
 
-## [hifigram](https://github.com/dharanish-v/hifigram)
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/spectrum-dark.svg">
-  <img src="assets/spectrum-light.svg" width="100%" alt="Two sound spectrums: a real lossless file fades out, a fake one stops dead at a cutoff">
-</picture>
+**[omni-compress](https://github.com/dharanish-v/omni-compress)** makes images and audio smaller, in the browser or in Node.js, with one API. It picks the fastest engine it can find: native web APIs, FFmpeg WebAssembly, or the FFmpeg on your machine.<br>
+[Playground](https://dharanish-v.github.io/omni-compress/) · [npm](https://www.npmjs.com/package/omni-compress) · TypeScript
 
-Finds out which copy of a song is really the best. It reads the true bit depth and sample rate from a few hundred KB of each file, then checks the spectrum: real lossless audio fades out naturally, while a converted MP3 stops dead at a cutoff.
+**[hifigram](https://github.com/dharanish-v/hifigram)** finds the best copy of any song across your Telegram channels, and catches fake lossless files by where their sound stops.<br>
+[How it works](https://github.com/dharanish-v/hifigram#readme) · Python
 
-**[See how it works](https://github.com/dharanish-v/hifigram#readme)** · Python, SQLite, FFmpeg
+**[moonflow](https://github.com/dharanish-v/moonflow)** is a private period tracker for iPhone. It works offline, sends nothing unless you sign in to sync, and has a second PIN that opens an empty decoy.<br>
+[Open the app](https://dharanish-v.github.io/moonflow/) · TypeScript, React
+
+</details>
